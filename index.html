@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SnapQR - Free QR Code Generator</title>
+
+<meta name="description" content="Generate beautiful QR codes for URLs, WiFi, Email, Phone Numbers, SMS and more. Download as PNG or SVG for free.">
+
+<meta name="keywords" content="QR Code Generator, Free QR Code, QR Maker, QR Creator">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<h2>SnapQR</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#generator">Generator</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+</ul>
+
+<button id="themeToggle">
+
+🌙
+
+</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>Create QR Codes Instantly</h1>
+
+<p>
+
+Generate professional QR codes completely free.
+
+Customize colors, sizes and download in seconds.
+
+</p>
+
+<a href="#generator" class="hero-btn">
+
+Generate Now
+
+</a>
+
+</div>
+
+<div class="hero-right">
+
+<div class="preview-card">
+
+<div id="heroQR"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="generator" class="generator">
+
+<div class="generator-container">
+
+<div class="controls">
+
+<h2>Create Your QR Code</h2>
+
+<label>
+
+QR Type
+
+</label>
+
+<select id="qrType">
+
+<option value="url">Website</option>
+
+<option value="text">Text</option>
+
+<option value="email">Email</option>
+
+<option value="phone">Phone</option>
+
+<option value="sms">SMS</option>
+
+<option value="wifi">WiFi</option>
+
+</select>
+
+<label>
+
+Content
+
+</label>
+
+<textarea
+id="qrInput"
+placeholder="Enter your content here..."
+></textarea>
+
+<label>
+
+Foreground Color
+
+</label>
+
+<input
+type="color"
+id="foreground"
+value="#2563eb">
+
+<label>
+
+Background Color
+
+</label>
+
+<input
+type="color"
+id="background"
+value="#ffffff">
+
+<label>
+
+QR Size
+
+</label>
+
+<input
+type="range"
+id="size"
+min="150"
+max="500"
+value="250">
+
+<div class="buttons">
+
+<button id="generate">
+
+Generate QR
+
+</button>
+
+<button id="downloadPNG">
+
+Download PNG
+
+</button>
+
+<button id="downloadSVG">
+
+Download SVG
+
+</button>
+
+</div>
+
+</div>
+
+<div class="preview">
+
+<div id="qrcode"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features" class="features">
+
+<h2>
+
+Why Choose SnapQR?
+
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<h3>⚡ Fast</h3>
+
+<p>
+
+Generate QR codes instantly.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🎨 Custom Colors</h3>
+
+<p>
+
+Create branded QR codes.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📱 Mobile Friendly</h3>
+
+<p>
+
+Works on every device.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>⬇ Free Downloads</h3>
+
+<p>
+
+Download PNG and SVG.
+
+</p>
+
+</div>
+
+</div>
+
+</section><section id="faq" class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Is SnapQR completely free?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. You can generate and download unlimited QR codes for free.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I customize my QR code?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Absolutely. Change colors, sizes and create a QR code that matches your brand.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Will my QR codes expire?
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    No. Static QR codes generated with SnapQR never expire.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h2>SnapQR</h2>
+
+            <p>
+                Free QR Code Generator for everyone.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Links</h3>
+
+            <ul>
+
+                <li><a href="#generator">Generator</a></li>
+
+                <li><a href="#features">Features</a></li>
+
+                <li><a href="#faq">FAQ</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>support@snapqr.com</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 SnapQR. All rights reserved.
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
